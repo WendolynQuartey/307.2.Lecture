@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Register</title>
+</head>
+<body>
+   <h1>Register Page</h1>
+   <br>
+   <form>
+      <label>
+         First Name
+         <input placeholder="Enter your Fplaceholder="Enter your " irst Name"type="text" id="userFirstName" required />
+      </label>
+      <br/>
+      <label>
+         Last Name
+         <input placeholder="Enter your Last Name"type="text" id="userLastName" required />
+      </label>
+      <br/>
+     <label>
+         Email
+         <input placeholder="Enter your Email" type="email" id="userEmail" required />
+      </label>
+      <br />
+      <label>
+         Password
+         <input placeholder="Enter your Password" class="password" name="password" id="password" />
+      </label>
+      <br/>
+      <label>
+         Confirm Password
+         <input placeholder="Confirm Password " class="password" name="confirmedPassword" id="confirmedPassword" />
+      </label>
+      <br/>
+      <div>
+         Gender
+         <label>
+         <input type="radio" name="userMale" id="userGender" />
+         Female
+         </label>
+         <label> 
+            <input type="radio" name="userMale" id="userGender" />
+            Male
+         </label>
+      </div>
+      <label>Date of Birth <input type="date" name="userDOB"></label>
+      <div>
+         Habits
+         <label><input type="checkbox" name="userHabit">You like sports</label>
+         <label><input type="checkbox" name="userHabit">You like to eat</label>
+         <label><input type="checkbox" name="userHabit">You like to sleep</label>
+      </div>
+   </form>
+   <input type="submit" value="Register"/>
+</body>
+</html>

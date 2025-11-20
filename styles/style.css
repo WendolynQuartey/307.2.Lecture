@@ -1,0 +1,59 @@
+/* External Stylesheet has the lowest precedence */
+
+body {
+  background-color: darkslategrey;
+  color: black;
+  font-size: 1.1em;
+}
+h1 {
+  color: coral;
+}
+#intro {
+  font-size: 1.3em;
+}
+.colorful {
+  color: orange;
+}
+
+
+
+
+section {
+  border: 5px solid black;
+  padding: 10px;
+  background-color: #dbfffe;
+}
+
+nav li {
+    list-style: none;
+    display: inline;
+}
+
+#navBar{
+    border: 4px dotted red;
+}
+
+.specialStyling{
+    background-color: rgba(255, 0, 0, 0.538);
+}
+
+
+/* unvisited link */
+a:link {
+  color: red;
+}
+
+/* visited link */
+a:visited {
+  color: green;
+}
+
+/* mouse over link */
+a:hover {
+  color: hotpink;
+}
+
+/* selected link */
+a:active {
+  color: blue;
+}
